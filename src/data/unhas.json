@@ -1,0 +1,28 @@
+[
+    {
+        "ID": 14,
+        "formato": "amendoado",
+        "comprimento": "curto",
+        "cor": "rosa",
+        "tipo": "gel",
+        "acessórios": "false"
+    },
+    
+    {
+        "ID": 17,
+        "formato": "stiletto",
+        "comprimento": "longo",
+        "cor": "azul turquesa",
+        "tipo": "acrílico",
+        "acessórios": "true"
+    },
+
+    {
+        "ID": 11,
+        "formato": "quadrado",
+        "comprimento": "longo",
+        "cor": "vermelho",
+        "tipo": "fibra",
+        "acessórios": "true"
+    }
+]

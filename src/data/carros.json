@@ -1,0 +1,25 @@
+[
+    {
+        "ID": 1,
+        "modelo": "Onix",
+        "ano": "2013",
+        "cor": "branco",
+        "modificado": "false"
+    },
+    
+    {
+        "ID": 2,
+        "modelo": "Jeep Renegade",
+        "ano": "2015",
+        "cor": "preto",
+        "modificado": "true"
+    },
+
+    {
+        "ID": 3,
+        "modelo": "Creta",
+        "ano": "2024",
+        "cor": "vermelho",
+        "modificado": "true"
+    }
+]

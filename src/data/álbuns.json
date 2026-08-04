@@ -1,0 +1,41 @@
+[
+    {
+        "ID": 4,
+        "artista": "Blackpink",
+        "título": "Born Pink",
+        "cor": "preto",
+        "ano de lançamento": "2022",
+        "número de faixas": "8",
+        "estrangeiro": "true"
+    },
+
+    {
+        "ID": 34,
+        "artista": "Ariana Grande",
+        "título": "Postions",
+        "cor": "branco",
+        "ano de lançamento": "2020",
+        "número de faixas": "14",
+        "estrangeiro": "true"
+    },
+    
+    {
+        "ID": 2,
+        "artista": "Ebony",
+        "título": "KM2",
+        "cor": "branco",
+        "ano de lançamento": "2025",
+        "número de faixas": "18",
+        "estrangeiro": "false"
+    },
+
+    {
+        "ID": 8,
+        "artista": "Stray Kids",
+        "título": "Noeasy",
+        "cor": "azul",
+        "ano de lançamento": "2021",
+        "número de faixas": "14",
+        "estrangeiro": "true"
+    }
+]
